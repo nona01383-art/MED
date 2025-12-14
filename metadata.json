@@ -1,0 +1,9 @@
+{
+  "name": "MedSync Healthcare Platform",
+  "description": "A comprehensive healthcare management platform with distinct dashboards for Users, Doctors, and Administrators.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
